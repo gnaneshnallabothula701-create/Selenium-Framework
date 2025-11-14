@@ -8,7 +8,7 @@ import pageObjects.CartPage;
 import pageObjects.ProductCatalogPage;
 
 public class ErrorValidationTest extends BaseTest {
-
+	//comments.
 	@Test(groups = {"ErrorHandling"})  //retryAnalyzer = IRetry.class)
 	public void loginErrorValidationTest() {
 		
