@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite parallel="tests" name="Failed suite [Suite]" guice-stage="DEVELOPMENT" verbose="0">
+  <test thread-count="5" parallel="tests" name="Error Validation Test(failed)" verbose="0">
+    <classes>
+      <class name="actualTests.ErrorValidationTest">
+        <methods>
+          <include name="loginErrorValidationTest"/>
+          <include name="tearDown"/>
+          <include name="lauchApplication"/>
+          <include name="productValidationTest"/>
+        </methods>
+      </class> <!-- actualTests.ErrorValidationTest -->
+    </classes>
+  </test> <!-- Error Validation Test(failed) -->
+  <test thread-count="5" parallel="tests" name="Submit Order Test(failed)" verbose="0">
+    <classes>
+      <class name="actualTests.SubmitOrderTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="checkOrder"/>
+          <include name="submitOrder" invocation-numbers="0 1"/>
+          <include name="lauchApplication"/>
+        </methods>
+      </class> <!-- actualTests.SubmitOrderTest -->
+    </classes>
+  </test> <!-- Submit Order Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
